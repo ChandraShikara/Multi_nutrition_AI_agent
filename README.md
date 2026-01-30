@@ -1,8 +1,8 @@
-🥗 Multi-Nutrition Agent AI
+# 🥗 Multi-Nutrition Agent AI
 
 An AI-powered nutrition assistant that provides personalized diet, health, and nutrition guidance using multiple intelligent agents based on user profile data.
 
-🚀 Project Overview
+## 🚀 Project Overview
 
 The Multi-Nutrition Agent AI system collects user health information (like age, gender, height, weight, activity level, etc.) and uses multiple AI agents to generate accurate, personalized nutrition insights.
 
@@ -16,60 +16,60 @@ Health analysis
 
 General food recommendations
 
-🧠 Key Features
+## 🧠 Key Features
 
-👤 User Profile Management
+### 👤 User Profile Management
 
-Name, age, gender
+- Name, age, gender
 
-Height, weight
+- Height, weight
 
-Activity level
+- Activity level
 
-🤖 Multiple AI Agents
+### 🤖 Multiple AI Agents
 
-Nutrition recommendation agent
+- Nutrition recommendation agent
 
-Health analysis agent
+- Health analysis agent
 
-Diet suggestion agent
+- Diet suggestion agent
 
-General Q&A agent
+- General Q&A agent
 
-💬 Ask AI Interface
+### 💬 Ask AI Interface
 
-Users can ask nutrition-related questions
+- Users can ask nutrition-related questions
 
 Example: “Is paneer good for fat loss?”
 
-📊 Personalized Responses
+## 📊 Personalized Responses
 
 AI answers are generated based on user profile + question
 
-🏗️ Tech Stack
-Frontend
+## 🏗️ Tech Stack
+### Frontend
 
-React.js
+- React.js
 
-HTML, CSS
+- HTML, CSS
 
-JavaScript
+- JavaScript
 
-Backend
+### Backend
 
-Python (FastAPI)
+- Python (FastAPI)
 
-LangFlow / Agent-based AI logic
+- LangChain / Agent-based AI logic
 
-REST APIs
+- REST APIs
 
-AI & Tools
+### AI & Tools
 
-LLM-based agents
+- LLM-based agents
 
-Prompt chaining
+- Prompt chaining
 
-Profile-aware response generation
+- Profile-aware response generation
 ```
 
 📂 Project Structure
@@ -114,31 +114,28 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-🎯 Use Cases
+## 🎯 Use Cases
 
-Personalized diet planning
+- Personalized diet planning
 
-Nutrition guidance for fitness goals
+- Nutrition guidance for fitness goals
 
-Healthy food suggestions
+- Healthy food suggestions
 
-Daily nutrition Q&A
+- Daily nutrition Q&A
 
-AI-powered health awareness
+- AI-powered health awareness
 
-📌 Future Enhancements
+## 📌 Future Enhancements
 
-Meal plan generation
+- Meal plan generation
 
-Calorie tracking
+- Calorie tracking
 
-User authentication
+- User authentication
 
-Database integration
+- Database integration
 
-Mobile-friendly UI
+- Mobile-friendly UI
 
-👨‍💻 Author
-
-Dandu Chandra Shikara
-Multi-Agent AI | Full-Stack | Nutrition Intelligence
+## Multi-Agent AI | Full-Stack | Nutrition Intelligence
