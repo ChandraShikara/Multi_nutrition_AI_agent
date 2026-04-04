@@ -1,10 +1,19 @@
 print(">>> DIET AGENT MODULE LOADED <<<")
 
-from services.llm import llm
-import json
-import os
-import re
+from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage, SystemMessage
+from dotenv import load_dotenv
+import os
+import json
+import re
+
+load_dotenv()
+
+llm = ChatGroq(
+    model="llama-3.1-8b-instant",
+    temperature=0,
+    api_key=os.getenv("GROQ_API_KEY"),
+)
 
 BASE_DIR = os.path.dirname(os.path.dirname(__file__))
 
@@ -14,24 +23,18 @@ PROMPT = open(
 ).read().strip()
 
 
-def _extract_json(text: str):
-    """
-    Extracts the FIRST valid JSON object from text.
-    Never crashes the server.
-    """
+def _extract_json(text: str) -> dict:
+    """Extract the first valid JSON object from text. Never crashes the server."""
     match = re.search(r"\{[\s\S]*\}", text)
     if not match:
         raise ValueError("No JSON found in LLM output")
 
     candidate = match.group(0)
-
-    # normalize quotes
     candidate = candidate.replace("'", '"')
-
     return json.loads(candidate)
 
 
-def recommend(profile: dict):
+def recommend(profile: dict) -> dict:
     print(">>> DIET AGENT FUNCTION CALLED <<<")
 
     messages = [
@@ -55,7 +58,6 @@ User profile (JSON):
 
     response = llm.invoke(messages)
     raw_output = response.content
-
     print(">>> RAW LLM OUTPUT <<<")
     print(raw_output)
 
